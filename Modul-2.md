@@ -35,3 +35,11 @@ Rata - rata social engineering lebih menggunakan komunikasi secara langsung kepa
 
 4. Observation:
     Praktikan social engineer akan melakukan observasi pada target mengenai rutinitas dari hari ke hari pada suatu lingkungan.
+
+## Pencegahan dan Mitigasi Social Engineering
+- Tidak membuka email atau attachment dari pengirim tidak dikenal.
+- Menggunakan MFA (Multifactor Authentication).
+- Hindari menyebarkan tentang informasi pribadi.
+- Berhati - hati pada teman yang dikenal secara online melalui media sosial.
+- Jangan tinggalkan komputer atau laptop dalam keadaan tidak terkunci di tempat publik.
+
