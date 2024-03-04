@@ -1,7 +1,7 @@
 # Modul Ethical Hacking
 
 1. [Modul 1: Pengantar Ethical Hacking](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-1)
-2. Modul 2: Social Engineering
+2. [Modul 2: Social Engineering](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-2)
 3. Modul 3: Pengantar Penetration Testing
 4. Modul 4: Reconnaisance
 5. Modul 5: Vulnerability Assessment
