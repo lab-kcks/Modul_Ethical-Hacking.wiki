@@ -1,7 +1,7 @@
 # Social Engineering
 
 ## Definisi
-Social Engineering adalah bentuk serangan kepada seseorang individu atau kelompok untuk mendapatkan data yang bersifat rahasia seperti *password*, *data pribadi*, dan lainnya dengan melakukan exploitasi terhadap emosi dan psikologi manusia.
+Social Engineering adalah bentuk serangan kepada seseorang individu atau kelompok untuk mendapatkan data yang bersifat rahasia seperti **password**, **data pribadi**, dan lainnya dengan melakukan exploitasi terhadap emosi dan psikologi manusia.
 
 Social engineering berfokus pada cara berpikir dan perilaku manusia. Setelah attacker mengetahui apa yang memicu tindakan korban, maka attacker dapat dengan mudah memanipulasinya.
 
@@ -43,3 +43,14 @@ Rata - rata social engineering lebih menggunakan komunikasi secara langsung kepa
 - Berhati - hati pada teman yang dikenal secara online melalui media sosial.
 - Jangan tinggalkan komputer atau laptop dalam keadaan tidak terkunci di tempat publik.
 
+## Social Engineering Toolkit (SET)
+Social Engineering Toolkit (SET) adalah sebuah alat yang didesign untuk mempermudah atau memfasilitasi jenis serangan Social Engineering. Seperti contohnya adalah **Spear Phising**, **Credential Harvester**, **Infectious Media Generator**, dan lainnya.
+
+Alat ini dapat digunakan dalam Linux, Windows, dan bahkan sudah tersedia apabila menggunakan Kali Linux.
+
+![SET](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/0ae4bc7c-70bf-4a82-989f-288808636737)
+
+## Referensi
+- CompTIA PenTest+ Student Guide (PT0-002)
+- https://medium.com/nerd-for-tech/overview-of-social-engineering-5d94530a96cf
+- https://medium.com/@cybernoob/beginner-guide-of-social-engineering-toolkit-set-eddf49c4c4f6
