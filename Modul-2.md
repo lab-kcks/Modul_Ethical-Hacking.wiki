@@ -23,4 +23,15 @@ Rata - rata social engineering lebih menggunakan komunikasi secara langsung kepa
 3. Baiting:
     Baiting adalah bentuk social engineering dimana attacker dengan sengaja meninggalkan atau menjatuhkan media fisik yang telah terinfeksi, saat korban menemukannya dan memasukkannya kedalam komputer.
 
+## Teknik Social Engineering
+1. Request:
+    Praktikan social engineer akan menyamar sebagai seorang dengan posisi yang dipercaya meminta target sebuah informasi.
 
+2. Interrogation:
+    Praktikan social engineer akan menyamar sebagai tokoh berwenang untuk memperoleh informasi intelijen.
+
+3. Surveys:
+    Praktikan social engineer akan melakukan survei kepada target untuk memperoleh data dan informasi secara informal.
+
+4. Observation:
+    Praktikan social engineer akan melakukan observasi pada target mengenai rutinitas dari hari ke hari pada suatu lingkungan.
