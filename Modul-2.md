@@ -50,6 +50,34 @@ Alat ini dapat digunakan dalam Linux, Windows, dan bahkan sudah tersedia apabila
 
 ![SET](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/0ae4bc7c-70bf-4a82-989f-288808636737)
 
+Berikut adalah contoh melakukan operasi dalam SET untuk melakukan kloning pada sebuah website:
+
+1. Jalankan tool dengan command `sudo setoolkit`.
+
+![SET-1](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/d1cf1a4f-98fd-4173-bcc5-2dabf17c6f5f)
+
+2. Pilih menu Social Engineering Attack, dan pilih Website Attack Vectors.
+
+![SET-2](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/2a158f4e-96c4-47e6-b396-f54845ca59a4)
+
+3. Kemudian pilih opsi Web Jacking Attack Method.
+
+![SET-3](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/a2f9cd2f-9568-4ead-a4f8-44b641477b28)
+
+4. Lalu pilih opsi Site Cloner.
+
+![SET-4](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/f3d06550-35d4-4858-b1c0-b1df1e2d5233)
+
+5. Masukan alamat yang dituju sebagai hasil dari melakukan kloning.
+
+![SET-55](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/bc27de0f-7bb3-4e0e-ba43-3b7f017eeb00)
+
+6. Terakhir masukan alamat yang dituju sebagai sebagai contoh saya menggunakan `google.com`
+
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/39010800/fbcd090e-963d-4b70-9976-019eaa36487e)
+
+7. Untuk report dari website yang telah kita lakukan klone akan berada pada directory `/root/.set/reports`
+
 ## Referensi
 - CompTIA PenTest+ Student Guide (PT0-002)
 - https://medium.com/nerd-for-tech/overview-of-social-engineering-5d94530a96cf
