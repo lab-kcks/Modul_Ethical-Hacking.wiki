@@ -9,16 +9,6 @@ Pentest bertujuan untuk mengungkap dan mengidentifikasi **SEMUA** kerentanan dal
 
 Peran Pentest adalah sebagai penasihat tepercaya untuk melaporkan kerentanan, langkah-langkah reproduksi yang terperinci, dan memberikan rekomendasi perbaikan yang sesuai, tetapi tidak ikut serta dalam menerapkan patch atau membuat perubahan kode, dll.
 
-### :warning: Sebelum melanjutkan...  
-
-Bagian penting dari Pentest adalah **legal** dan **ethical**. 
-
-Penetration Testing adalah salah satu profesi di mana Anda diizinkan, untuk sementara waktu (selama periode pengujian yang diotorisasi), melakukan tindakan terhadap sebuah perusahaan yang akan melanggar hukum apabila dalam kondisi lainnya. 
-
-Melakukan pemindaian atau aktivitas apapun yang berinteraksi dengan **SEMUA** sistem organisasi tanpa persetujuan tertulis yang eksplisit dalam bentuk Lingkup Kerja yang ditandatangani oleh kedua belah pihak adalah melanggar hukum dan dapat mengakibatkan tindakan hukum bahkan pidana.
-
-Jangan menjalankan tools yang berpotensi **merusak jaringan** dan menyebabkan gangguan yang dapat menyebabkan waktu **downtime** dan **kerugian pendapatan**. Lakukan dengan hati-hati dan terukur. 
-
 ### Klasifikasi Penetration Testing
 | Tipe Pentest | Akses Awal |
 | :--: | :-- |
@@ -30,6 +20,16 @@ Jangan menjalankan tools yang berpotensi **merusak jaringan** dan menyebabkan ga
 | Blackbox | **Minimal.** Hanya informasi penting, seperti IP address dan domain. |
 | Greybox | **Extended.** diberikan informasi tambahan, seperti URL tertentu, nama host, subnet, dan sejenisnya |
 | Whitebox | **Maximum.** Semua Informasi diberikan, Mendapat wawasan internal dari seluruh struktur sistem, memungkinkan untuk mempersiapkan serangan menggunakan informasi internal. Informasi yang diberikan dapat berupa konfigurasi terperinci, kredensial admin, kode sumber aplikasi web, dll. |
+
+<h2> :warning: Sebelum melanjutkan...  </h2>
+
+Bagian penting dari Pentest adalah **legal** dan **ethical**. 
+
+Penetration Testing adalah salah satu profesi di mana Anda diizinkan, untuk sementara waktu (selama periode pengujian yang diotorisasi), melakukan tindakan terhadap sebuah perusahaan yang akan melanggar hukum apabila dalam kondisi lainnya. 
+
+Melakukan pemindaian atau aktivitas apapun yang berinteraksi dengan **SEMUA** sistem organisasi tanpa persetujuan tertulis yang eksplisit dalam bentuk Lingkup Kerja yang ditandatangani oleh kedua belah pihak adalah melanggar hukum dan dapat mengakibatkan tindakan hukum bahkan pidana.
+
+Jangan menjalankan tools yang berpotensi **merusak jaringan** dan menyebabkan gangguan yang dapat menyebabkan waktu **downtime** dan **kerugian pendapatan**. Lakukan dengan hati-hati dan terukur. 
 
 ## Penetration Testing Phases
 ![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/c5f426b2-3a2d-438f-bab2-f6ea864ee9b9)
