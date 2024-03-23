@@ -1,13 +1,13 @@
 # Pengantar Penetration Testing
 
 ## Definisi Penetration Testing
-Penetration Testing (Pentest) adalah percobaan serangan yang terorganisir, terarah, dan terotorisasi untuk menguji infrastruktur TI dan para pertahanannya (dalam bentuk sumber daya sistem dan manusia) untuk menentukan kerentanan mereka keamanan TI.
+Penetration Testing (pentest) adalah percobaan serangan yang terorganisir, terarah, dan terotorisasi untuk menguji infrastruktur TI dan para pertahanannya (dalam bentuk sumber daya sistem dan manusia) untuk menentukan kerentanan mereka keamanan TI.
 
 Penetration Testers menerapkan berbagai teknik dan analisis untuk mengukur dampak dari kerentanan tertentu terhadap **confidentiality**, **integrity**, and **availability** suatu sistem dan data organisasi.
 
 Pentest bertujuan untuk mengungkap dan mengidentifikasi **SEMUA** kerentanan dalam sistem yang sedang diselidiki dan meningkatkan keamanan sistem yang diuji.
 
-Peran Pentest adalah sebagai penasihat tepercaya untuk melaporkan kerentanan, langkah-langkah reproduksi yang terperinci, dan memberikan rekomendasi perbaikan yang sesuai, tetapi tidak ikut serta dalam menerapkan patch atau membuat perubahan kode, dll.
+Peran pentest adalah sebagai penasihat tepercaya untuk melaporkan kerentanan, langkah-langkah reproduksi yang terperinci, dan memberikan rekomendasi perbaikan yang sesuai, tetapi tidak ikut serta dalam menerapkan patch atau membuat perubahan kode, dll.
 
 ### Klasifikasi Penetration Testing
 | Tipe Pentest | Akses Awal |
@@ -23,7 +23,7 @@ Peran Pentest adalah sebagai penasihat tepercaya untuk melaporkan kerentanan, la
 
 <h2> :warning: Sebelum melanjutkan...  </h2>
 
-Bagian penting dari Pentest adalah **legal** dan **ethical**. 
+Bagian penting dari pentest adalah **legal** dan **ethical**. 
 
 Penetration Testing adalah salah satu profesi di mana Anda diizinkan, untuk sementara waktu (selama periode pengujian yang diotorisasi), melakukan tindakan terhadap sebuah perusahaan yang akan melanggar hukum apabila dalam kondisi lainnya. 
 
@@ -52,7 +52,7 @@ Information gathering adalah proses memperoleh informasi tentang komponen suatu 
 
 Tahap ini penting karena informasi, pengetahuan yang diperoleh, kesimpulan, dan langkah yang akan diambil didasarkan pada informasi yang didapatkan. Waktu, kesabaran, dan komitmen pribadi memainkan peran penting dalam Information gathering. Banyak Pentester cenderung langsung mengeksploitasi suatu potensi kerentanan. Hal ini sering kali gagal dan dapat menyebabkan hilangnya waktu yang signifikan. 
 
-Sebelum melanjutkan ke tahap selanjutnya, Information gathering harus diselesaikan secara menyeluruh. Pentest dilakukan dalam suatu jangka waktu yang terbatas, sehingga tidak ingin adanya waktu waktu yang terbuang yang dapat menyebabkan kita melewatkan sesuatu yang penting.
+Sebelum melanjutkan ke tahap selanjutnya, Information gathering harus diselesaikan secara menyeluruh. pentest dilakukan dalam suatu jangka waktu yang terbatas, sehingga tidak ingin adanya waktu waktu yang terbuang yang dapat menyebabkan kita melewatkan sesuatu yang penting.
 
 ### Vulnerability Assesment
 Vulnerability Assessment adalah proses evaluasi hasil dari tahap Information gathering, mencari kerentanan yang diketahui dalam sistem, dan aplikasi untuk menemukan kemungkinan vektor serangan. Vulnerability Assessment dapat dilakukan baik secara manual maupun otomatis.
@@ -68,44 +68,44 @@ Ketika Pentester mengeksploitasi layanan tertentu untuk tujuan kita mendapatkan 
 Selama Penetration Testing, klien sering kali ingin mengetahui seberapa jauh penyerang dapat masuk ke jaringan mereka untuk menunjukkan kepada klien dampak dari akses yang dapat diakibatkan oleh sebuah kerentanan. 
 
 ### Lateral Movement
-Lateral movement menggambarkan pergerakan di dalam jaringan internal organisasi target  untuk mengakses sistem lainnya pada tingkat _privileges_ (hak) yang sama atau lebih tinggi. Proses ini sering dilakukan berulang kali yang dikombinasikan dengan Post-Exploitation. 
+Lateral movement menggambarkan pergerakan di dalam jaringan internal organisasi target untuk mengakses sistem lainnya pada tingkat _privileges_ (hak) yang sama atau lebih tinggi. Proses ini sering dilakukan berulang kali yang dikombinasikan dengan Post-Exploitation. 
 
 Sebagai contoh, seorang Pentester telah mendapatkan pijakan di sebuah webserver, dan telah meningkatkan _privileges_ (hak) dengan menemukan kata sandi. Lalu ditemui bahwa kata sandi tersebut juga dapat digunakan pada sebuah Database yang mana terdapat kredensial lain untuk melanjutkan akses ke sistem lainnya.
 
 ### Proof-of-Concept
-Pada tahap ini, Pentester akan mendokumentasikan langkah-langkah yang diambil untuk mencapai kompromi jaringan atau tingkat akses tertentu. Tujuannya adalah untuk memberikan gambaran tentang bagaimana pontesial kelemahan yang ditemukan dapat dieksploitasi untuk mencapai tujuan sehingga mereka dapat melihat gambaran yang jelas tentang bagaimana setiap kerentanan guna membantu memprioritaskan upaya perbaikan mereka. 
+Pada tahap ini, pentester akan mendokumentasikan langkah-langkah yang diambil untuk berhasil mengeksploitasi suatu kerentanan. Tujuannya adalah untuk memberikan gambaran tentang bagaimana pontesial kelemahan yang ditemukan dapat dieksploitasi sehingga mereka dapat melihat gambaran yang jelas tentang bagaimana kerentanan dapat terjadi guna membantu upaya perbaikan mereka. 
 
 Jika kita tidak mendokumentasikan langkah-langkah kita dengan baik, akan sulit bagi klien untuk memahami apa yang dapat kita lakukan dengan demikian, membuat upaya remediasi mereka menjadi lebih sulit. Jaringan yang besar mungkin memiliki banyak sistem yang saling beroperasi dan ketergantungan yang harus diperiksa. Hanya karena Pentester menemukan kerentanan tertentu, bukan berarti organisasi dapat dengan mudah memperbaikinya hanya dengan mengubah satu sistem, karena hal ini dapat berdampak negatif pada bisnis.
 
 ### Post-Engagement
-Selama Post-Engagement, dokumentasi terperinci disiapkan untuk manajemen perusahaan klien untuk memahami tingkat keparahan kerentanan yang ditemukan dalam bentuk mengadakan rapat  dan terkadang memberikan presentasi eksekutif. 
+Selama Post-Engagement, dokumentasi terperinci disiapkan kepada klien untuk memahami tingkat keparahan kerentanan yang ditemukan dalam bentuk mengadakan rapat dan terkadang memberikan presentasi eksekutif. 
 
-Pada tahap ini, Pentester juga harus membersihkan semua jejak tindakan yang telah dilakukan sehingga tidak ada sistem yang dapat dieksploitasi. Sebagai contoh, meninggalkan webshell yang mudah ditemukan, init kita membahayakan jaringan karena kecerobohan kita. Oleh karena itu, sangat penting untuk menghapus semua konten yang telah kita transfer ke sistem selama Pentest sehingga jaringan perusahaan dibiarkan dalam kondisi yang sama seperti sebelum Pentest. 
+Pada tahap ini, Pentester juga harus membersihkan semua jejak tindakan yang telah dilakukan sehingga tidak ada sistem yang dapat dieksploitasi. Sebagai contoh, meninggalkan webshell yang mudah ditemukan, kecerobohan ini akan membahayakan karena dapat di lain waktu akan ditemukan oleh aktor jahat yang memiliki niat-niat yang tidak baik. Oleh karena itu, sangat penting untuk menghapus semua konten yang telah kita transfer ke sistem selama pentest sehingga jaringan perusahaan dibiarkan dalam kondisi yang sama seperti sebelum pentest. 
 
-Pentester umumnya juga akan testing pasca-remediasi untuk menguji apakah perbaikan yang dilakukan klien telah dilakukan dengan benar atau masih dapat di eksploitasi kembali dengan cara-cara lainnya.
+Pentester umumnya juga akan testing pasca-remediasi untuk menguji apakah perbaikan yang dilakukan telah dilakukan dengan benar atau masih dapat di eksploitasi kembali dengan cara-cara lainnya.
 
 ## Penetration Testing Methodologies
-Metodologi Pentest secara sederhana adalah suatu kerangka bekerja untuk memandu pentester ke alat dan metodologi yang tepat untuk digunakan dalam penetration testing, tergantung pada jenis pentest dan cakupan pengujian yang mereka rencanakan untuk dijalankan. 
+Metodologi pentest secara sederhana adalah suatu kerangka bekerja untuk memandu pentester pada alat dan metodologi yang tepat untuk digunakan dalam melakukan kerjanya, sesuai pada jenis pentest dan cakupan pengujian yang direncanakan untuk dijalankan. 
 
-Setelah pentester memulai pekerjaanya, mereka harus mengacu pada kerangka kerja tersebut selama pengujian. Setelah pentest selesai, pentester harus terus menggunakan kerangka kerja tersebut untuk membantu mereka mengevaluasi lebih lanjut dan melaporkan temuan mereka.
+Setelah pentester memulai pekerjaanya, mereka harus mengacu pada metodologi tersebut selama pengujian. Setelah pentest selesai, pentester juga harus terus menggunakan metodologi tersebut untuk membantu mereka mengevaluasi lebih lanjut dan melaporkan temuannya.
 
 ## Common Frameworks
 Beberapa dari Framework/Methodology yang paling popular dan sering digunakan:
 
 1. Open-Source Security Testing Methodology Manual  
-Open-Source Security Testing Methodology Manual (OSSTMM) dibuat oleh Institute for Security and Open Methodologies (ISECOM). Hal ini dimaksudkan sebagai kerangka kerja bagi penyedia layanan untuk menemukan dan menyelesaikan kerentanan, seperti data sensitif dan masalah seputar otentikasi.
+Open-Source Security Testing Methodology Manual (OSSTMM) dibuat oleh Institute for Security and Open Methodologies (ISECOM). Framework ini dimaksudkan bagi pentester dan juga klien untuk menemukan dan menyelesaikan kerentanan, seperti yg melingkupi data sensitif dan masalah seputar otentikasi.
 
 2. Open Web Application Security Project  
-OWASP adalah sebuah organisasi sumber terbuka yang didedikasikan untuk keamanan aplikasi web. Metodologi ini dapat digunakan secara terpisah atau sebagai bagian dari kerangka kerja untuk pengujian Web, Mobile, API, atapun IoT.
+OWASP adalah sebuah organisasi sumber terbuka yang didedikasikan untuk keamanan aplikasi web. Metodologi ini dapat digunakan secara terpisah atau sebagai bagian dari framework untuk pengujian Web, Mobile, API, atapun IoT.
 
 3. Penetration Testing Execution Standard  
 PTES adalah metode pengujian penetrasi yang komprehensif. Beberapa fitur utama PTES ada pada tahap exploitation dan post-exploitation.
 
 4. Information System Security Assessment Framework  
-ISSAF adalah kerangka kerja pengujian pena yang didukung oleh Grup Information Systems Security Group (OISSG). Metodologi ini tidak lagi dipertahankan dan kemungkinan besar bukan sumber terbaik untuk informasi yang paling baru. Namun, salah satu kekuatan utamanya adalah bahwa metodologi ini menghubungkan langkah-langkah pentesting individual.
+ISSAF adalah framework pentest yang didukung oleh Grup Information Systems Security Group (OISSG). Metodologi ini tidak lagi dipertahankan dan kemungkinan besar bukan sumber terbaik untuk informasi yang paling baru. Namun, salah satu daya tarik utamanya adalah bahwa metodologi ini menghubungkan langkah-langkah pentesting individual.
 
 5. National Institute of Standards and Technology  
-NIST adalah kerangka kerja keamanan siber yang menyediakan seperangkat standar pengujian bawah Departemen Perdagangan AS dan harus dianggap sebagai standar minimum yang harus diikuti.
+NIST adalah framework keamanan siber yang menyediakan seperangkat standar pengujian bawah Departemen Perdagangan AS dan dianggap sebagai standar minimum yang harus diikuti.
 
 ## Referensi
 - [HTB Academy - Penetration Testing Process](https://academy.hackthebox.com/module/details/90)
