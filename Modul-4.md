@@ -1,13 +1,13 @@
 # Reconnaissance and Digital Footprinting
 
 ## Topik Pembelajaran
-- Kenapa harus recon?
-- Reconnaissance and Digital Footprinting tools
-- How to use NMAP as Service scanner
-- How to use Rustscan as Port scanner
-- Hot to use Gobuster as directory scanner
-- How to verify service vulnerability using NMAP script
-- Subdomain enumeration using subfinder
+- [Kenapa harus recon?](#kenapa-harus-recon)
+- [Reconnaissance and Digital Footprinting tools](#reconnaissance-and-digital-footprinting-tools)
+- [How to use NMAP as Service scanner](#how-to-use-nmap-as-service-scanner)
+- [How to use Rustscan as Port scanner](#how-to-use-rustscan-as-port-scanner)
+- [Hot to use Gobuster as directory scanner](#how-to-use-gobuster-as-directory-scanner)
+- [How to verify service vulnerability using NMAP script](#how-to-verify-service-vulnerability-using-nmap-script)
+- [Subdomain enumeration using subfinder](#subdomain-enumeration-using-subfinder)
 
 ## Mohon Dibaca Sebelum Lanjut
 
