@@ -4,7 +4,7 @@
 2. [Modul 2: Social Engineering](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-2)
 3. [Modul 3: Pengantar Penetration Testing](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-3)
 4. [Modul 4: Reconnaisance](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-4)
-5. Modul 5: Vulnerability Assessment
+5. [Modul 5: Vulnerability Assessment](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-5)
 6. Modul 6: Pengantar Web Penetration Testing dan Kali Linux
 7. Modul 7: Reporting
 8. Modul 8: Web Penetration Testing – Broken Access Control and Business Logic Error
