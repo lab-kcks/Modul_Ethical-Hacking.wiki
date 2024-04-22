@@ -21,7 +21,7 @@ Peran pentest adalah sebagai penasihat tepercaya untuk melaporkan kerentanan, la
 | Greybox | **Extended.** diberikan informasi tambahan, seperti URL tertentu, nama host, subnet, dan sejenisnya |
 | Whitebox | **Maximum.** Semua Informasi diberikan, Mendapat wawasan internal dari seluruh struktur sistem, memungkinkan untuk mempersiapkan serangan menggunakan informasi internal. Informasi yang diberikan dapat berupa konfigurasi terperinci, kredensial admin, kode sumber aplikasi web, dll. |
 
-<h2> :warning: Sebelum melanjutkan...  </h2>
+<h2> ⚠ Sebelum melanjutkan  </h2>
 
 Bagian penting dari pentest adalah **legal** dan **ethical**. 
 
