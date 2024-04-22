@@ -286,6 +286,9 @@ Kegagalan kriptografi adalah ketika penyerang sering menargetkan data sensitif, 
 
 #### 3. Injection
 Serangan injeksi terjadi ketika penyerang mengeksploitasi kerentanan pada aplikasi web yang menerima data yang tidak dipercaya. Jenis yang termasuk SQL Injections dan Command Injection. Kategori ini sekarang juga mencakup Cross Site Scripting (XSS). Dengan memasukkan kode berbahaya ke dalam kolom input, penyerang dapat menjalankan perintah yang tidak sah, mengakses basis data yang sensitif, dan berpotensi mendapatkan kendali atas sistem.
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/9fec20d8-d5d6-43f1-8ead-4d5be57b7dee" alt="burp-1" width="600"/>
+</p>
 
 #### 4. Insecure Design
 Insecure Design adalah kategori baru yang berfokus pada kerentanan desain dan kontrol yang tidak efektif dibandingkan dengan implementasi yang lemah atau cacat. Menciptakan desain yang aman dan siklus pengembangan perangkat lunak yang aman membutuhkan kombinasi budaya, metodologi, dan alat. Pelatihan pengembang dan pemodelan ancaman yang kuat tentang pola desain yang aman harus diterapkan untuk mengurangi risiko desain yang tidak aman yang menciptakan kerentanan kritis.
@@ -308,8 +311,6 @@ Software and Data Integrity Failures berkaitan dengan kode dan infrastruktur yan
 <p align="center">
     <img src="https://media.discordapp.net/attachments/1073613218817245285/1224687806840967208/GKHKbNqW4AAVaGP.png?ex=6630db66&is=661e6666&hm=7f24c22bb579ff344aa88979d7ca33792aeea9ccc8361a3ed5b18a3526f545fc&=&format=webp&quality=lossless&width=345&height=437" alt="burp-1" width="300"/>
 </p>
-
-
 
 #### 9. Security Logging and Monitoring Failures
 Security Logging and Monitoring penting untuk memiliki pencatatan dan pemantauan yang memadai dalam mendeteksi bahaya lebih awal, dengan harapan dapat membatasi kerusakan, dan dalam forensik insiden untuk menentukan ruang lingkup insiden. Hanya dengan menghasilkan data saja jelas tidak cukup, organisasi harus memiliki proses pengumpulan, penyimpanan, peringatan, dan eskalasi yang memadai. Organisasi juga harus memverifikasi bahwa proses-proses ini bekerja dengan benar.
