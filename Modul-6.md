@@ -325,12 +325,43 @@ untuk penjelasan lebih detail mengenai OWASP TOP-10 dapat diakses pada link [ini
 
 ## Password Cracking
 
+### Introduction
+Anggaplah ada aplikasi web yang memiliki fitur login, di mana aplikasi tersebut harus menyimpan kredensial pengguna seperti email dan password di dalam suatu database.
+
+Jika pada satu saat, ketika database tersebut mungkin terancam dan datanya dapat diperoleh oleh aktor jahat. Jika password disimpan dalam bentuk _plaintext_, maka informasi sensitif yang dipercayakan pengguna kepada Anda: password mereka, yang mungkin saja digunakan juga dalam aplikasi lainnya.
+
+Maka dari itu, kata password biasanya di-hash dengan _one-way hashing function_. Alasan mengapa hash lebih disukai daripada enkripsi adalah karena enkripsi dapat bekerja dua arah, artinya data yang dienkripsi dapat diubah kembali menjadi data aslinya. Namun, hash adalah fungsi satu arah saja, artinya keluaran hash tidak dapat diubah kembali menjadi nilai aslinya. Yang maknanya apabila aktor jahat mendapatkan sebuah password hash, maka ia tidak akan dapat mengembalikannya kedalam bentuk password semulanya. 
+
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/71c2cc56-f3db-4e45-89b0-87941e1c4ca2" alt="" width=500>
+</p>
+
+
+Fungsi hash itu ada banyak dengan masing-masing algoritma, kompleksitas dan keamanan yang berbeda. Listnya dapat dilihat dari [wikipedia](https://en.wikipedia.org/wiki/List_of_hash_functions)
+
+Tetapi hash itu tidak sempurna, informasi yang di-hash akan tetap berguna: Karena fungsi hash yang sama akan selalu menghasilkan hash yang sama untuk input yang sama. Aktor jahat dapat mencoba semua meng-hash beberapa kemungkinan password yang mungkin digunakan oleh user dan membandingkan hasil hashnya dengan hash yang ditemukan pada database aplikasi.
+
+Password Cracking adalah jenis serangan siber yang melibatkan proses memulihkan password dari data yang telah disimpan atau dikirim oleh sistem komputer dalam bentuk acak dengan memecahkan (atau berhasil menebak) password yang digunakan untuk melindungi akun-akun sensitif. Umumnya terdapat 2 cara untuk melakukan Password Cracking seperti tabel dibawah ini
+
+| Brute Force Attack | Dictionary Attack | 
+| :--: | :--: |
+| Mencoba menebak kata sandi dengan mencoba secara sistematis setiap kombinasi karakter yang mungkin | Mencoba menebak kata sandi dengan mencoba secara sistematis setiap kata yang mungkin ada di dalam kamus |
+| Lambat dan intensif secara komputasi | Cepat tetapi dibatasi oleh kata-kata dalam kamus |
+| Dapat menebak kata sandi dengan panjang berapa pun | Biasanya terbatas pada kata sandi dengan panjang yang masuk akal |
+
+Pada modul ini kita akan melakukan serangan yang berbasis _Dictionary Attack_. Di dalam Kali Linux, terdapat sebuah file yang disebut **rockyou.txt**. File ini sangat besar dan diisi baris per baris dengan password yang bocor dan disebarkan kepada publik yang pernah terjadi ini.
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/c62401c8-9dc4-48bd-b739-723c9b944e9d" alt="" width=600>
+</p>
+
+_Dictionary Attack_ akan mencoba meng-hash baris per baris dalam file tersebut (atau kita sebut dengan kamus/wordlist) dan akan membandingkannya dengan hash yang telah dibocorkan. Apabila hashnya sama maka password sebenarnya telah ditemukan.
+<p align="center">
+    <img src="image-38.png" alt="" width=500>
+</p>
+
 ### John the Ripper
 
 ### Hashcat
-
-### other tools
-
 
 ## Referensi
 - https://portswigger.net/burp/application-security-testing/dast
