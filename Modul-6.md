@@ -344,20 +344,22 @@ Tetapi hash itu tidak sempurna, informasi yang di-hash akan tetap berguna: Karen
 Password Cracking adalah jenis serangan siber yang melibatkan proses memulihkan password dari data yang telah disimpan atau dikirim oleh sistem komputer dalam bentuk acak dengan memecahkan (atau berhasil menebak) password yang digunakan untuk melindungi akun-akun sensitif. Umumnya terdapat 2 cara untuk melakukan Password Cracking seperti tabel dibawah ini
 
 | Brute Force Attack | Dictionary Attack | 
-| :--: | :--: |
+| :---: | :---: |
 | Mencoba menebak kata sandi dengan mencoba secara sistematis setiap kombinasi karakter yang mungkin | Mencoba menebak kata sandi dengan mencoba secara sistematis setiap kata yang mungkin ada di dalam kamus |
 | Lambat dan intensif secara komputasi | Cepat tetapi dibatasi oleh kata-kata dalam kamus |
 | Dapat menebak kata sandi dengan panjang berapa pun | Biasanya terbatas pada kata sandi dengan panjang yang masuk akal |
 
 Pada modul ini kita akan melakukan serangan yang berbasis _Dictionary Attack_. Di dalam Kali Linux, terdapat sebuah file yang disebut **rockyou.txt**. File ini sangat besar dan diisi baris per baris dengan password yang bocor dan disebarkan kepada publik yang pernah terjadi ini.
+
+_Dictionary Attack_ akan mencoba meng-hash baris per baris dalam file tersebut (atau kita sebut dengan kamus/wordlist) dan akan membandingkannya dengan hash yang telah dibocorkan. Apabila hashnya sama maka password sebenarnya telah ditemukan.
 <p align="center">
     <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/c62401c8-9dc4-48bd-b739-723c9b944e9d" alt="" width=600>
 </p>
 
-_Dictionary Attack_ akan mencoba meng-hash baris per baris dalam file tersebut (atau kita sebut dengan kamus/wordlist) dan akan membandingkannya dengan hash yang telah dibocorkan. Apabila hashnya sama maka password sebenarnya telah ditemukan.
-<p align="center">
-    <img src="image-38.png" alt="" width=500>
-</p>
+terdapat banyak dictionary lain untuk kasus dan kegunaannya masing, diantara lain:
+- [SecList](https://github.com/danielmiessler/SecLists)
+- [Indonesian Wordlist](https://github.com/geovedi/indonesian-wordlist)
+- etc...
 
 ### John the Ripper
 
