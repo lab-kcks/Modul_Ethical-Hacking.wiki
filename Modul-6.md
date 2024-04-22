@@ -182,7 +182,7 @@ berikut adalah tampilan dashboard Burp Suite yang telah berhasil di install.
     <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/0bb7e1d6-16d5-48c6-a11c-8eaaaa918680" alt="burp-dashboard" width="500"/>
 </p>
 
-### Proxy Setup
+### FoxyProxy
 agar memudahkan web browser dalam switch antara menggunakan web proxy atau tidak kita akan menginstall extension yang memudahkan hidup kita.
 
 1. Tambahkan ekstensi [foxyproxy](https://getfoxyproxy.org/) pada [chrome](https://chromewebstore.google.com/detail/foxyproxy/gcknhkkoolaabfmlnjonogaaifnjlfnp) atau [firefox](https://addons.mozilla.org/id/firefox/addon/foxyproxy-standard/) browser pilihan.
@@ -277,8 +277,12 @@ Berikut adalah list untuk trend celah keamanan pada aplikasi web serta perubahan
 
 #### 1. Broken Access Control
 Access control adalah sistem yang mengatur akses pengguna agar mereka tidak dapat melakukan hal-hal di luar izin yang dimilikinya. Kegagalan dalam sistem ini biasanya mengakibatkan bocornya informasi yang tidak diizinkan, perubahan data, atau penghapusan data secara tidak sah, atau bahkan melakukan fungsi bisnis di luar batas wewenang pengguna tersebut.
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/648bfdab-6e3b-4c68-bab0-8870044958b2" alt="burp-1" width="600"/>
+</p>
 
 #### 2. Cryptographic Failures 
+Kegagalan kriptografi adalah ketika penyerang sering menargetkan data sensitif, seperti kata sandi, nomor kartu kredit, dan informasi pribadi, ketika Anda tidak melindunginya dengan benar. Ini adalah akar penyebab tereksposnya data sensitif yang tidak dilindungi dengan baik.
 
 #### 3. Injection
 Serangan injeksi terjadi ketika penyerang mengeksploitasi kerentanan pada aplikasi web yang menerima data yang tidak dipercaya. Jenis yang termasuk SQL Injections dan Command Injection. Kategori ini sekarang juga mencakup Cross Site Scripting (XSS). Dengan memasukkan kode berbahaya ke dalam kolom input, penyerang dapat menjalankan perintah yang tidak sah, mengakses basis data yang sensitif, dan berpotensi mendapatkan kendali atas sistem.
@@ -289,6 +293,10 @@ Insecure Design adalah kategori baru yang berfokus pada kerentanan desain dan ko
 #### 5. Security Misconfiguration
 Pentingnya menyadari bahwa menggunakan konfigurasi standar secara otomatis tidak menjamin keamanan perangkat lunak. kesalahan konfigurasi keamanan seperti izin yang terlalu luas, nilai default yang tidak aman yang tidak diubah, atau pesan kesalahan yang terlalu terbuka dapat memberikan jalur yang mudah bagi penyerang untuk membobol aplikasi.
 
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/d547a311-009e-4305-9abf-c54c916e84d2" alt="burp-1" width="600"/>
+</p>
+
 #### 6. Vulnerable and Outdated Components
 Aplikasi modern dibangun dengan menggunakan library, framework, package ataupun module third party yang umumnya bersifat open source. Seperti yang diharapkan dari perangkat lunak apa pun, kerentanan pada library dan komponen akan secara rutin ditemukan, diperbaiki, dan versi baru dirilis. Tantangan untuk mengidentifikasi semua komponen yang digunakan, melacak status kerentanannya, dan secara rutin membangun kembali dan menguji perangkat lunak yang digunakan adalah hal yang sangat penting. Jika salah satu komponen tersebut rentan, bisa terjadi pencurian data atau pengambilalihan server. Jika aplikasi menggunakan komponen yang diketahui memiliki kerentanan, ini dapat memicu serangan yang menyebabkan kerugian.
 
@@ -297,14 +305,22 @@ Mengidentifikasi dan mengesahkan pengguna adalah praktik keamanan yang mendasar.
 
 #### 8. Software and Data Integrity Failures
 Software and Data Integrity Failures berkaitan dengan kode dan infrastruktur yang lemah sehingga menerima kode yang tidak memiliki integritas yang seharusnya. Contohnya adalah ketika sebuah aplikasi bergantung pada plugin, library, atau modul dari sumber yang tidak tepercaya, Pipeline CI/CD yang tidak aman, kode berbahaya, atau kompromi sistem. Terakhir, banyak aplikasi sekarang menyertakan fungsionalitas pembaruan otomatis, di mana pembaruan diunduh tanpa verifikasi integritas yang memadai dan diterapkan pada aplikasi yang sebelumnya dipercaya. Penyerang berpotensi mengunggah pembaruan mereka sendiri untuk didistribusikan dan dijalankan pada semua instalasi. Contoh lainnya adalah ketika objek atau data dikodekan atau diserialisasikan ke dalam struktur yang dapat dilihat dan dimodifikasi oleh penyerang yang rentan terhadap deserialisasi yang tidak aman.
+<p align="center">
+    <img src="https://media.discordapp.net/attachments/1073613218817245285/1224687806840967208/GKHKbNqW4AAVaGP.png?ex=6630db66&is=661e6666&hm=7f24c22bb579ff344aa88979d7ca33792aeea9ccc8361a3ed5b18a3526f545fc&=&format=webp&quality=lossless&width=345&height=437" alt="burp-1" width="300"/>
+</p>
+
+
 
 #### 9. Security Logging and Monitoring Failures
 Security Logging and Monitoring penting untuk memiliki pencatatan dan pemantauan yang memadai dalam mendeteksi bahaya lebih awal, dengan harapan dapat membatasi kerusakan, dan dalam forensik insiden untuk menentukan ruang lingkup insiden. Hanya dengan menghasilkan data saja jelas tidak cukup, organisasi harus memiliki proses pengumpulan, penyimpanan, peringatan, dan eskalasi yang memadai. Organisasi juga harus memverifikasi bahwa proses-proses ini bekerja dengan benar.
 
 #### 10. Server-Side Request Forgery (SSRF)
 SSRF terjadi setiap kali aplikasi web mengirim permintaan kepada sumber resource lainnya tanpa memvalidasi URL yang disediakan pengguna. Hal ini memungkinkan penyerang untuk memaksa aplikasi mengirim permintaan yang dibuat ke tujuan yang tidak diharapkan, bahkan ketika dilindungi oleh firewall, VPN, atau jenis access control lainnya. Peningkatan aplikasi web modern berkaitan erat dengan pengambilan resouce pada sumber lainnya menjadi hal yang makin umum akibatnya, kejadian SSRF meningkat. Selain itu, tingkat keparahan SSRF menjadi lebih tinggi karena layanan cloud dan kompleksitas arsitektur.
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/131709f5-4031-450a-91e2-f838ed6da66b" alt="burp-1" width="400"/>
+</p>
 
-untuk penjelasan lebih detail tentang laporan tersebut dapat diakses pada link [ini](https://owasp.org/Top10/A01_2021-Broken_Access_Control/). 
+untuk penjelasan lebih detail mengenai OWASP TOP-10 dapat diakses pada link [ini](https://owasp.org/Top10/A01_2021-Broken_Access_Control/) . 
 
 ## Password Cracking
 
@@ -318,7 +334,6 @@ untuk penjelasan lebih detail tentang laporan tersebut dapat diakses pada link [
 ## Referensi
 - https://portswigger.net/burp/application-security-testing/dast
 - https://www.hackingarticles.in/burp-suite-for-pentester-configuring-proxy/
-- kali.org
 - https://www.kali.org/get-kali/#kali-platforms
 - https://www.kali.org/tools/
 - https://www.kali.org/docs/wsl/wsl-preparations/
