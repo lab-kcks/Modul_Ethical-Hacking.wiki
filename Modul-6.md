@@ -264,20 +264,34 @@ Sebelum terjun kepada spesifik dari Browser, mari kita dapatkan CA Certificate d
         <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/ba81b0e6-87c8-4fc5-91cb-5d461ff3c64e" alt="chrom-ext" width="300"/>
     </p>
 
-### Intercepting Web Requests
+### Intercepting Requests
 menggunakan BurpSuite sebagai proxy, kita dapat melakukan intercept dan melihat dan memanipulasi isi dari request dan response aplikasi web. 
 
 Pada Tab **proxy**, terdapat button intercept yang dapat mengaktifkan dan menonaktifkan fitur tersebut. Silahkan pastikan bahwa fitur tersebut telah diaktifkan sehingga bertuliskan [**Intercept is on**]
     <p align="center">
-        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/7c9695f9-907d-40ee-825e-f197388ebf38" alt="chrom-ext" width="300"/>
+        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/7c9695f9-907d-40ee-825e-f197388ebf38" alt="chrom-ext" width="700"/>
     </p>
 
 selanjutnya kita melakukan dua hal, [**Forward**] ataupun [**Drop**]. [**Forward**] akan meneruskan request kepada web server yang dituju, dan response juga akan diterima oleh BurpSuite. sedangkan [**Drop**] akan membatalkan request yang semula sehingga web server tidak akan pernah menerima request dan juga aplikasi web tidak akan pernah mendapatkan responsenya kembali.
     <p align="center">
-        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/9306635e-23dc-45ba-ac0a-c2e14b033da6" alt="chrom-ext" width="300"/>
+        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/9306635e-23dc-45ba-ac0a-c2e14b033da6" alt="chrom-ext" width="1200"/>
     </p>
 
 ### Repeating Requests
+Repeating Request memungkinkan kita untuk mengirim kembali request yang sebelumnya pernah dikirim melalui BurpSuite. Pada Tab [**Proxy**], bukalah Subtab [**HTTP History**], disini kita dapat melihat seluruh request dan response yang dilalui oleh BurpSuite termasuk yang tidak kita intercept.
+    <p align="center">
+        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/ae0dccad-199c-470f-822c-1773d2747bcb" alt="chrom-ext" width="1200"/>
+    </p>
+
+Pilihlah salah satu request yang ingin dikirim kan ulang, click mouse kanan dan pilih [**Send to Repeater**]
+    <p align="center">
+        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/df467cd0-cc18-402e-8764-d8c82c9b5b1c" alt="chrom-ext" width="700"/>
+    </p>
+
+Lalu buka Tab Repeater dan dapat menekan button [**Send**] untuk mengirimkan request tersebut. Kita juga dapat merubah request yang ada dalam Tab ini dan request yang dikirimkan akan menyesuaikan dengan perubahan yang telah dilakukan. 
+    <p align="center">
+        <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/c1880418-90c2-4848-8655-bb6e8c09ec5f" alt="chrom-ext" width="1200"/>
+    </p>
 
 ## Common Web Attacks
 The Open Web Application Security Project, atau OWASP, adalah sebuah organisasi nirlaba internasional yang didedikasikan untuk keamanan aplikasi web. Salah satu prinsip OWASP adalah bahwa semua materi mereka tersedia secara bebas dan mudah diakses yang termasuk dokumentasi, peralatan, video, dan forum. Salah satu proyek mereka yang paling terkenal adalah OWASP Top 10.
