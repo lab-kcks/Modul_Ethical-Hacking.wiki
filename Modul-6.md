@@ -293,6 +293,68 @@ Lalu buka Tab Repeater dan dapat menekan button [**Send**] untuk mengirimkan req
         <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/c1880418-90c2-4848-8655-bb6e8c09ec5f" alt="chrom-ext" width="1200"/>
     </p>
 
+### Fuzzing Request with Intruder
+Intruder adalah utilitas fuzzing terdapat dalam Burp Suite. Untuk mengirim request ke Intruder, klik kanan pada request lalu pilih [**Send to Intruder**]. 
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/733a703b-e96c-4db7-af89-9435caa9e997" alt="chrom-ext" width="1000"/>
+</p>
+
+Lalu di Tab Intruder, kita harus menentukan field atau parameter yang akan dilakukan fuzzing. Highlight value yang ada pada field atau parameter lalu tekan button [**Add**]. 
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/097a7416-d6e9-4f7b-bd5e-017f6856c1e5" alt="chrom-ext" width="1000"/>
+</p>
+
+Pada screenshot dibawah dapat dilihan bahwa request akan melakukan sebuah login. terlihat pada request tersebut mengandung 3 query parameter `username`, `password` dan `Login`. Disini kita akan mencoba melakukan brute force untuk dapat login, sehingga kita akan menspesifikasikan value `username` dan `password` sebagai sesuatu yang akan kita fuzzing, dan terlihat bahwa dua value tersebut telah di highlight menjadi warna ungu.
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/49154e2e-c55a-4e69-a33e-d28cf4878d47" alt="chrom-ext" width="1000"/>
+</p>
+
+Selanjutnya itu kita menentukan tipe serangan yang ingin dilakukan. Terdapat 4 tipe serangan:
+1. Sniper
+2. Battering ram
+3. Pitchfork
+4. Cluster Bomb 
+
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/629c8aa8-a321-4010-a642-5cb8ebc180eb" alt="chrom-ext" width="1000"/>
+</p>
+
+Untuk lebih detail mengenai attack types dapat dibaca [disini](https://portswigger.net/burp/documentation/desktop/tools/intruder/configure-attack/attack-types)
+
+setelah itu kita akan menentukan payload atau wordlist yang akan dipakai untuk melakukan fuzzing. Untuk itu buka Subtab [**Payload**]
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/21ab653a-b82d-4bdb-8a5a-891eb730eb66" alt="chrom-ext" width="500"/>
+</p>
+
+**Payload Set** adalah banyaknya posisi, field atau parameter unique yang masing-masing akan memiliki payload yang berbeda ketika fuzzing dilakukan dan ditentukan oleh Attack Types dan banyaknya field yang di highlight pada tahap sebelumnya.
+
+**Payload Type** 
+Payload type adalah jenis tipe data yang akan dijadikan sebagai, payload. Umumnya ada 2 yaitu `Number` dan `Simple List`
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/ff1f4e13-3d3e-4155-a635-8963be82f0f2" alt="chrom-ext" width="500"/>
+</p>
+
+Pada tipe payload `Number` kita dapat menspesifikasikan untuk nilai awal dan akhir serta step fuzzing numeric tersebut. mirip seperti `range(start, end, step)` yang ada python. Pada contoh dibawah ini saya memulai dari 0 hingga 10 dengan step 2 sehingga ketika serangan diluncurkan, Intruder akan fuzzing dengan nilai-nilai 0, 2, 4, 6, 8, 10. Kasus ini cocok apabila terdapat `id` yang bersifat incremental disebuah request yang dilakukan seperti `http://vulnerable.com/user/:id`
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/434bfc7f-fd09-4525-a8c0-7eb2b2ea6615" alt="chrom-ext" width="500"/>
+</p>
+
+Pada tipe payload `Simple List` kita dapat mengisi payload dengan kumpulan string atau value tebakan secara sistematis. Untuk menambahkan value kedalam list kita dapat mengetikkan value tersebut pada form yang terletak disamping button [**Add**] lalu menekan button tersebut. Atau juga dapat menggunakan sebuah file dengan menekan button [**Load**]   
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/43822f82-71c9-4d27-bd97-21dff7db5498" alt="chrom-ext" width="500"/>
+</p>
+
+Penjelasan lebih detail untuk tipe2 lainnya dapat dibaca [disini](https://portswigger.net/burp/documentation/desktop/tools/intruder/configure-attack/payload-types)
+
+Apabila semua sudah sedia, maka kita dapat memulai serangan dengan click [**Start Attack**] pada ujung kanan atas. Lalu serangan akan dimulai
+<p align="center">
+    <img src="https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/106898320/96c9ae17-aad3-45b5-a919-3a2f27b3c8e7" alt="chrom-ext" width="1000"/>
+</p>
+
+### Further Materials
+video berikut oleh [CryptoCat](https://github.com/Crypto-Cat/) sangat direkomendasikan apabila ingin mengulang materi atau mempelajari lebih lanjut dasar-dasar dari Burp Suite.
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/24dUQ1LvopE/0.jpg)](https://www.youtube.com/watch?v=24dUQ1LvopE)
+
 ## Common Web Attacks
 The Open Web Application Security Project, atau OWASP, adalah sebuah organisasi nirlaba internasional yang didedikasikan untuk keamanan aplikasi web. Salah satu prinsip OWASP adalah bahwa semua materi mereka tersedia secara bebas dan mudah diakses yang termasuk dokumentasi, peralatan, video, dan forum. Salah satu proyek mereka yang paling terkenal adalah OWASP Top 10.
 
