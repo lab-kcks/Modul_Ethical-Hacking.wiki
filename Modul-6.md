@@ -352,7 +352,8 @@ Apabila semua sudah sedia, maka kita dapat memulai serangan dengan click [**Star
 </p>
 
 ### Further Materials
-video berikut oleh [CryptoCat](https://github.com/Crypto-Cat/) sangat direkomendasikan apabila ingin mengulang materi atau mempelajari lebih lanjut dasar-dasar dari Burp Suite.
+video berikut oleh [CryptoCat](https://github.com/Crypto-Cat/) sangat direkomendasikan apabila ingin mengulang materi atau mempelajari lebih lanjut dasar-dasar dari Burp Suite.  
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/24dUQ1LvopE/0.jpg)](https://www.youtube.com/watch?v=24dUQ1LvopE)
 
 ## Common Web Attacks
