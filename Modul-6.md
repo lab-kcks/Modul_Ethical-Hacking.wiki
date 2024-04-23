@@ -5,7 +5,7 @@ Kali Linux  adalah distribusi Linux berbasis Debian yang bersifat open-source, d
 
 Kali Linux berisi modifikasi spesifik industri serta beberapa ratus alat yang ditujukan untuk berbagai tugas Keamanan Informasi, seperti Penetration Testing, Riset, Digital Forensic, Reverse Engineering, dan Read Teaming.
 
-### tools
+### Tools
 Beberapa tool yang terdapat di Kali yang paling sering digunakan atau populer adalah:
 
 1. Nmap  
@@ -362,6 +362,64 @@ terdapat banyak dictionary lain untuk kasus dan kegunaannya masing, diantara lai
 - etc...
 
 ### John the Ripper
+John adalah command-line tool yang paling mudah digunakan dan ramah pemula untuk password cracking. Asumsikan kita memiliki file `hashes.txt` dengan konten sebagai berikut:
+```bash
+┌──(kali㉿kali)-[~/Documents/wiki]
+└─$ cat hashes.txt 
+MisterH:$2y$10$IT4k5kmSGvHSO9d6M/1w0eYiB5Ne9XzArQRFJTGThNiy/yBtkIj12
+MyMom:$2a$12$SOn8Pf6z8fO/nVsNbAAequ/P6vLRJJl7gCUEiYBU2iLHn4G/p/Zw2
+``` 
+
+cara umum untuk crack password menggunakan john adalah seperti berikut, tanpa menspesifikasikan sebuah wordlist, john akan menggunakan dictionary defaultnya sendiri.
+```bash
+john <hash_file> 
+```
+
+untuk menggunakan dictionary khusus atau custom selain dictionary default john dapat dilakukan sebagai berikut
+```bash
+john <hash_file> --wordlist=/path/to/wordlist.txt
+```
+
+untuk menampilkan password dari hash yang berhasil di crack, dapat menggunakan perintah berikut
+```bash
+john --show <hash_file>
+```
+
+berikut contoh menggunakan file hash yang sebelumnya telah dicontohkan
+```bash
+┌──(kali㉿kali)-[~/Documents/wiki]
+└─$ john hashes.txt --wordlist=/usr/share/wordlists/rockyou.txt
+Using default input encoding: UTF-8
+Loaded 2 password hashes with 2 different salts (bcrypt [Blowfish 32/64 X3])
+Remaining 1 password hash
+Cost 1 (iteration count) is 4096 for all loaded hashes
+Will run 6 OpenMP threads
+Press 'q' or Ctrl-C to abort, almost any other key for status
+spongebob1       (MyMom)     
+1g 0:00:00:25 DONE (2024-04-23 13:03) 0.03974g/s 53.65p/s 53.65c/s 53.65C/s winston..eunice
+Use the "--show" option to display all of the cracked passwords reliably
+Session completed.
+
+┌──(kali㉿kali)-[~/Documents/wiki]
+└─$ john --show hashes.txt                                     
+MisterH:tequieromucho
+MyMom:spongebob1
+
+2 password hashes cracked, 0 left
+```
+
+gunakan `john -h` atau `man john` untuk detail lebih lanjut. Atau gunakan cheatsheet dibawah ini untuk kasus-kasus dimana john sering digunakan:
+
+| Command | tldr; |
+| :--- | :---- |
+| `john path/to/hashes.txt` | Crack password hashes |
+| `john --show path/to/hashes.tx`t | Show passwords cracked |
+| `john --show --users=user_ids path/to/hashes1.txt path/to/hashes2.txt ...` | Display users' cracked passwords by user identifier from multiple files |
+| `john --wordlist=path/to/wordlist.txt path/to/hashes.txt` | Crack password hashes, using a custom wordlist |
+| `john --list=formats` | List available hash formats |
+| `john --format=md5crypt path/to/hashes.txt` | Crack password hashes, using a specific hash format |
+| `john --rules path/to/hashes.txt` | Crack password hashes, enabling word mangling rules |
+| `john --restore=path/to/mycrack.rec` | Restore an interrupted cracking session from a state file, e.g. mycrack.rec |
 
 ### Hashcat
 
