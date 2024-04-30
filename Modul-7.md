@@ -19,12 +19,19 @@ Bagian ini harus mencakup:
 - Standar yang diterapkan pada pengujian, seperti standar PTES untuk jaringan, OWASP untuk aplikasi.
 - Standar kepatuhan yang dipertimbangkan dalam pengujian.
 
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/68809ff1-1844-45ef-8b90-8347f38dcb02)
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/287042c2-ad6e-4881-97b7-c23a4d0407a9)
+
+
 ### Executive Summary
 *Executive Summary* merupakan bagian terpenting dari laporan pentest. Ini adalah bagian yang akan dibaca terlebih dahulu oleh manajemen eksekutif atau pemangku kepentingan utama. Ringkasan ini harus memberikan gambaran singkat tentang temuan utama, tingkat risiko yang terkait, serta rekomendasi umum untuk peningkatan keamanan.
 
 Executive summary berisi bagian-bagian yang serupa dengan bagian lain dari laporan, tetapi dalam bentuk ringkasan. Dimana memungkinkan, tabel, grafik, dan gambar harus digunakan untuk membantu menyampaikan temuan dengan cepat berdasarkan tingkat keparahan, item untuk segera ditangani, dll.
 
 Executive summary umumnya akan ditempatkan di bagian awal laporan pentest, tetapi ditulis terakhir setelah semua temuan lainnya telah dikompilasi dan disusun. Ini adalah bagian paling kritis dari laporan karena para eksekutif non-teknis kemungkinan besar akan menentukan anggaran untuk perbaikan vulnerability dan kebutuhan pentesting.
+
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/9a0d0e5b-ce8d-4999-a5e0-12cb3b1fc8fd)
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/008ffde4-8c1f-4efa-843d-bd3df68a50f6)
 
 ### Key Findings/Techinal Findings
 Bagian ini adalah bagian terpenting bagi tim teknis, karena itulah ditempatkan sebagai bagian utama kedua dari laporan.
@@ -37,10 +44,14 @@ Untuk setiap vulnerability yang berhasil diidentifikasi, pentester akan membuat 
 - Risk secara keseluruhan berdasarkan sifat kerentanan, kemudahan eksploitasi, kemungkinan eksploitasi, dan dampak terhadap bisnis secara keseluruhan.
 - Recommendation.
 
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/ea960722-2a07-4eca-82e9-f0df5ea9b518)
+
 ### Full Pentest Results
 Bagian ini mencakup semua detail untuk semua pengujian yang dilakukan. Alih-alih berfokus pada kerentanan, bagian ini akan berfokus pada tinjauan sistem demi sistem dan uji demi uji dari proses pengujian penetrasi. Bagian ini akan membahas semua metode serangan yang dicoba, termasuk yang tidak berhasil.
 
 Bagian ini bisa sangat panjang karena akan berisi banyak detail. Biasanya akan ditulis sebagai draf atau catatan awal dalam prosesnya dan pengetes dapat menempatkan catatan dan screenshot di sini secara awal.
+
+![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/2eb7bee2-093b-458d-850c-0328a7756c6f)
 
 ## Template Pentest Report
 Terdapat beberapa template pentest report yang dapat kita contoh. Salah satu template yang baik adalah milik TCM Security. Berikut adalah template pentest report milik TCM Security:
