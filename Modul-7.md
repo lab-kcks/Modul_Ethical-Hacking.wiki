@@ -33,7 +33,7 @@ Executive summary umumnya akan ditempatkan di bagian awal laporan pentest, tetap
 ![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/9a0d0e5b-ce8d-4999-a5e0-12cb3b1fc8fd)
 ![image](https://github.com/lab-kcks/Modul_Ethical-Hacking/assets/54212814/008ffde4-8c1f-4efa-843d-bd3df68a50f6)
 
-### Key Findings/Techinal Findings
+### Key Findings/Technical Findings
 Bagian ini adalah bagian terpenting bagi tim teknis, karena itulah ditempatkan sebagai bagian utama kedua dari laporan.
 
 Untuk setiap vulnerability yang berhasil diidentifikasi, pentester akan membuat laporan mengenenai vulnerability tersebut. Semua vulnerability akan dicantumkan dan dijelaskan secara rinci dalam bagian ini, dengan informasi tambahan yang menjelaskan:
