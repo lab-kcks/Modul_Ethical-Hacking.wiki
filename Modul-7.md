@@ -14,7 +14,7 @@ Setiap perusahaan memiliki format laporan pentest masing-masing. Tidak ada suatu
 Engagement Summary dapat menjadi bagian pertama yang ditulis karena hal tersebut merupakan *statement of work* (perjanjian kerjasama). Bagian ini memberikan konteks untuk hasil pentesting di akhir nanti dan seharusnya menjelaskan baik setiap persyaratan atau batasan tambahan yang diperkenalkan dalam proses testing.
 
 Bagian ini harus mencakup:
-- Scope, termasuk alamat IP, sistem, aplikasi, pengecualian, dll.
+- Scope, termasuk alamat IP, sistem, aplikasi, larangan, dll.
 - Jadwal waktu testing, termasuk tanggal dan waktu (jika terbatas) untuk resource tertentu (contoh: hanya menguji aplikasi web antara pukul 22.00 dan 23.00 pada hari kerja).
 - Standar yang diterapkan pada pengujian, seperti standar PTES untuk jaringan, OWASP untuk aplikasi.
 - Standar kepatuhan yang dipertimbangkan dalam pengujian.
