@@ -26,7 +26,7 @@ Bagian ini harus mencakup:
 ### Executive Summary
 *Executive Summary* merupakan bagian terpenting dari laporan pentest. Ini adalah bagian yang akan dibaca terlebih dahulu oleh manajemen eksekutif atau pemangku kepentingan utama. Ringkasan ini harus memberikan gambaran singkat tentang temuan utama, tingkat risiko yang terkait, serta rekomendasi umum untuk peningkatan keamanan.
 
-Executive summary berisi bagian-bagian yang serupa dengan bagian lain dari laporan, tetapi dalam bentuk ringkasan. Dimana memungkinkan, tabel, grafik, dan gambar harus digunakan untuk membantu menyampaikan temuan dengan cepat berdasarkan tingkat keparahan, item untuk segera ditangani, dll.
+Executive summary berisi bagian-bagian yang serupa dengan bagian lain dari laporan, tetapi dalam bentuk ringkasan. Tabel, grafik, dan gambar biasanya digunakan untuk membantu menyampaikan temuan dengan cepat dan efisien.
 
 Executive summary umumnya akan ditempatkan di bagian awal laporan pentest, tetapi ditulis terakhir setelah semua temuan lainnya telah dikompilasi dan disusun. Ini adalah bagian paling kritis dari laporan karena para eksekutif non-teknis kemungkinan besar akan menentukan anggaran untuk perbaikan vulnerability dan kebutuhan pentesting.
 
