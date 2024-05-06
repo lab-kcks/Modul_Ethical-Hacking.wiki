@@ -7,7 +7,7 @@
 5. [Modul 5: Vulnerability Assessment](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-5)
 6. [Modul 6: Pengantar Web Penetration Testing dan Kali Linux](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-6)
 7. [Modul 7: Reporting](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-7)
-8. Modul 8: Web Penetration Testing – Broken Access Control and Business Logic Error
+8. [Modul 8: Web Penetration Testing – Broken Access Control and Business Logic Vulnerability](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-8)
 9. Modul 9: Web Penetration Testing – SQL Injection
 10. Modul 10: Web Penetration Testing – XSS (Cross-Site Scripting)
 11. Modul 11: Web Penetration Testing – File Inclusion and File Upload
