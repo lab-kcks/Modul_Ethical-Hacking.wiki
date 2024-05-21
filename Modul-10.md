@@ -9,6 +9,8 @@ Cross-site scripting (juga disingkat sebagai XSS) adalah *web vulnerability* yan
 ## But, how does XSS works?
 Cross-site scripting bekerja dengan memanipulasi situs web yang rentan sehingga menjalankan kode JavaScript berbahaya terhadap korban, sehinnga *attacker* dapat mengontrol interaksi korban dengan aplikasi tersebut.
 
+<img src='https://portswigger.net/web-security/images/cross-site-scripting.svg'>
+
 ## Type of XSS
 Ada tiga tipe XSS yang umum, yaitu:
 1. Reflected XSS, di mana kode berbahaya berasal dari *HTTP request* saat ini.
