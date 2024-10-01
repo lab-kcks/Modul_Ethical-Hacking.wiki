@@ -12,4 +12,4 @@
 10. [Modul 10: Web Penetration Testing – XSS (Cross-Site Scripting)](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-10)
 11. [Modul 11: Web Penetration Testing – File Inclusion and File Upload](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-11)
 12. [Modul 12: Web Penetration Testing – SSRF and XXE](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-12)
-13. Modul 13: Privilege Escalation
+13. [Modul 13: Privilege Escalation](https://github.com/lab-kcks/Modul_Ethical-Hacking/wiki/Modul-13)
